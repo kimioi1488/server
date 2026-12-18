@@ -40,8 +40,8 @@ from sqlalchemy import create_engine, text
 
 DATABASE_URL = os.environ.get("LICENSE_DATABASE_URL") or \
     "sqlite:///" + os.path.join(os.path.dirname(__file__), "licenses.sqlite3")
-JWT_SECRET = os.environ.get("LICENSE_JWT_SECRET", "W2XJSUynv0AMo6CAtfHur5smbk4bAIQP__WqiuFgdROq4uU9SKjTY5hAjYSsoGK8")
-ADMIN_SECRET = os.environ.get("LICENSE_ADMIN_SECRET", "xev-sw_iBUZllrXjgu1R8y4zTP8Xhsgt5WWR_2R5-c2Zh_4KIaYod0JbNcWBX74-")
+JWT_SECRET = os.environ.get("LICENSE_JWT_SECRET", "change-me")
+ADMIN_SECRET = os.environ.get("LICENSE_ADMIN_SECRET", "change-me")
 JWT_ALGORITHM = "HS256"
 TOKEN_LIFETIME = timedelta(minutes=15)   # на сколько клиент может жить без связи с сервером,
                                           # опираясь на последний полученный токен (грейс-период)
