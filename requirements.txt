@@ -1,6 +1,0 @@
-fastapi>=0.110
-uvicorn[standard]>=0.29
-pyjwt>=2.8
-requests>=2.31
-sqlalchemy>=2.0
-psycopg[binary]>=3.1
